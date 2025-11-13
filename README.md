@@ -53,7 +53,7 @@ The key research questions:
 This project was conducted at **HTW Berlin – Hochschule für Technik und Wirtschaft Berlin** within the **KIWI Project**.
 
 - [**Prof. Dr. Katharina Simbeck**](https://iug.htw-berlin.de) – Professor of Business Informatics (Information Management) - HTW Berlin
-- [**Mariam Mahran**](https://mariamkhmahran.github.io/) – Research Assistant, AI & Interpretability - HTW Berlin
+- [**Mariam Mahran**](https://mariamkhmahran.github.io/connect/) – Research Assistant, AI & Interpretability - HTW Berlin
 
 ---
 
