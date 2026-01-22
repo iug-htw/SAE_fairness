@@ -211,19 +211,23 @@ The `archive/` folder contains:
 - Preliminary analyses not included in the **camera-ready paper**.
 - Retained for reproducibility and historical reference.
 
-<!-- ---
+---
 
 ## Citation
 
 If you use this code, please cite:
 
 ```bibtex
-@inproceedings{simbeck2025sae,
-...
-
-
+@inproceedings{SimbeckMahran2025,
+      title={{Mechanistic Interpretability with SAEs: Probing Religion, Violence, and Geography in Large Language Models}}, 
+      author={Katharina Simbeck and Mariam Mahran},
+      year={2025},
+      eprint={2509.17665},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2509.17665}
+}
 ```
-} -->
 
 ---
 
@@ -233,3 +237,7 @@ This work was carried out as part of the **KIWI Project**, generously funded by 
 
 We also gratefully acknowledge the Neuronpedia API, which provided access to SAE activations and feature explanations.
 Their open infrastructure was essential for the experiments conducted in this study.
+
+---
+
+<p align="center"><i>Probing Religion, Violence, and Geography in Large Language Models - HTW Berlin, 2025</i></p>
