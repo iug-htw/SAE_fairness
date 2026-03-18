@@ -221,11 +221,10 @@ If you use this code, please cite:
 @inproceedings{SimbeckMahran2025,
       title={{Mechanistic Interpretability with SAEs: Probing Religion, Violence, and Geography in Large Language Models}}, 
       author={Katharina Simbeck and Mariam Mahran},
+      conference={Third AEQUITAS Workshop on Fairness and Bias in AI | co-located with ECAI 2025}
       year={2025},
-      eprint={2509.17665},
-      archivePrefix={arXiv},
       primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2509.17665}
+      url={https://ceur-ws.org/Vol-4147/paper13.pdf}
 }
 ```
 
